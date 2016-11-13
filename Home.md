@@ -6,7 +6,7 @@ Reading List
    polls devices for <motionDetectionAlarm>, not continuous
   
 [ZoneMinderHikvisionTrigger](https://github.com/jshank/ZoneMinderHikvisionTrigger)   
-   zm_HikvisionMotion.pl make continuous pul by url using EV::loop
+   zm_HikvisionMotion.pl make continuous pull by url using EV::loop
    LWP -> MultipartFilter -> Twig -> AlertStreamHandler
     
 [HikvisionZM](https://github.com/waynieack/HikvisionZM)   
